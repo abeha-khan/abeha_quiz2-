@@ -25,7 +25,7 @@ app.mount("/static", StaticFiles(directory="static"), name="static")
 @app.get("/api/time")
 def get_time():
     now = datetime.utcnow().isoformat() + "Z"
-    return {"message": "Hello from FastAPI!", "server_time": now}
+    return {"message": "HELLO CCL STUDENT !!", "server_time": now}
 
 
 # Serve the SPA at the root path
